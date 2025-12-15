@@ -1,0 +1,5 @@
+Remove-Item -Force .git
+# or the shorthand alias:
+del /f/s/q .git
+# or using rmdir:
+rmdir /s .git
